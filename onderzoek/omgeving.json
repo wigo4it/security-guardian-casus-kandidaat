@@ -1,0 +1,62 @@
+{
+  "applications": [
+    {
+      "AppId": "11111111-2222-4333-8444-100000000000",
+      "Name": "aanvragen-api"
+    },
+    {
+      "AppId": "11111111-2222-4333-8444-100000000001",
+      "Name": "documenten-worker"
+    },
+    {
+      "AppId": "11111111-2222-4333-8444-100000000002",
+      "Name": "notificaties"
+    },
+    {
+      "AppId": "11111111-2222-4333-8444-100000000003",
+      "Name": "status-api"
+    }
+  ],
+  "knownEgress": [
+    {
+      "IP": "192.0.2.10",
+      "Purpose": "build-runner",
+      "Description": "Voert de pipelines uit."
+    },
+    {
+      "IP": "192.0.2.20",
+      "Purpose": "release-bot",
+      "Description": "Haalt na elke deployment het diagnostics-artifact op en legt vast welke versie waar draait."
+    },
+    {
+      "IP": "192.0.2.30",
+      "Purpose": "aanvragen-worker",
+      "Description": "Uitgaand adres van aanvragen-api."
+    },
+    {
+      "IP": "192.0.2.31",
+      "Purpose": "documenten-worker",
+      "Description": "Uitgaand adres van documenten-worker."
+    },
+    {
+      "IP": "192.0.2.32",
+      "Purpose": "notificaties-worker",
+      "Description": "Uitgaand adres van notificaties."
+    },
+    {
+      "IP": "192.0.2.33",
+      "Purpose": "status-worker",
+      "Description": "Uitgaand adres van status-api."
+    },
+    {
+      "IP": "192.0.2.40",
+      "Purpose": "developer-vpn",
+      "Description": "VPN voor ontwikkelaars."
+    },
+    {
+      "IP": "203.0.113.60",
+      "Purpose": "approved-status-monitor",
+      "Description": "Goedgekeurde externe dienst die de beschikbaarheid van status-api controleert."
+    }
+  ]
+}

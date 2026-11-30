@@ -1,0 +1,7 @@
+2026-10-30T14:47:00Z run_id=812039 repository=civic/aanvragen-api
+DEBUG effective environment:
+APPLICATION_ID=11111111-2222-4333-8444-100000000000
+CREDENTIAL_KEY_ID=aaaaaaaa-bbbb-4ccc-8ddd-200000000000
+APPLICATION_SECRET=DEMO_ONLY_NOT_A_VALID_CREDENTIAL_7d341bce
+API_BASE_URL=https://api.civic.example
+status=deployment-complete
