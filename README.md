@@ -58,9 +58,10 @@ Zet je regel in één blok dat je in ADX in zijn geheel kunt plakken en uitvoere
 
 ## Inleveren
 
-- Een analyse van maximaal twee pagina's.
-- Je KQL-regel, met een korte uitvoerinstructie: welke database, in welke volgorde en wat de verwachte uitkomst is.
-- Of en hoe je AI hebt gebruikt, en hoe je de uitkomsten hebt gecontroleerd.
+Lever twee bestanden in:
+
+- **Een PDF** met je analyse van maximaal twee pagina's. Beschrijf daarnaast, buiten die twee pagina's, of en hoe je AI hebt gebruikt en hoe je de uitkomsten hebt gecontroleerd.
+- **Je KQL-regel als `.kql`- of `.txt`-bestand**, met bovenaan als commentaar een korte uitvoerinstructie: welke database, in welke volgorde en wat de verwachte uitkomst is.
 
 Schrijf je analyse in het Nederlands. Engelse technische termen zijn prima en hebben vaak de voorkeur.
 
